@@ -16,35 +16,35 @@ Options:
 
 --enable=<id>        Enable additional checks. The available ids are:
 
-                          * all
+ * all
 						  
                                   Enable all checks. It is recommended to only use --enable=all when the whole program is scanned, because this enables unusedFunction.
 								  
-                          * warning
+ * warning
 						  
                                   Enable warning messages
 								  
-                          * style
+ * style
 						  
                                   Enable all coding style checks. All messages with the severities 'style', 'performance' and 'portability' are enabled.
 								  
-                          * performance
+ * performance
 						  
                                   Enable performance messages
 								  
-                          * portability
+ * portability
 						  
                                   Enable portability messages
 								  
-                          * information
+ * information
 						  
                                   Enable information messages
 								  
-                          * unusedFunction
+ * unusedFunction
 						  
                                   Check for unused functions. It is recommendto only enable this when the whole program is scanned.
 								  
-                          * missingInclude
+ * missingInclude
 						  
                                   Warn if there are missing includes. For detailed information, use '--check-config'.
 								  
