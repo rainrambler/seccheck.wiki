@@ -8,47 +8,47 @@ Options:
 						 
 -D<ID>               Define preprocessor symbol. Unless --max-configs or --force is used, Cppcheck will only check the given configuration when -D is used.
                      
-					 Example: '-DDEBUG=1 -D__cplusplus'.
+  Example: '-DDEBUG=1 -D__cplusplus'.
 						 
 -U<ID>               Undefine preprocessor symbol. Use -U to explicitly hide certain #ifdef <ID> code paths from checking.
 
-                     Example: '-UDEBUG'
+  Example: '-UDEBUG'
 
 --enable=<id>        Enable additional checks. The available ids are:
 
  * all
 						  
-                                  Enable all checks. It is recommended to only use --enable=all when the whole program is scanned, because this enables unusedFunction.
+  Enable all checks. It is recommended to only use --enable=all when the whole program is scanned, because this enables unusedFunction.
 								  
  * warning
 						  
-                                  Enable warning messages
+  Enable warning messages
 								  
  * style
 						  
-                                  Enable all coding style checks. All messages with the severities 'style', 'performance' and 'portability' are enabled.
+  Enable all coding style checks. All messages with the severities 'style', 'performance' and 'portability' are enabled.
 								  
  * performance
 						  
-                                  Enable performance messages
+  Enable performance messages
 								  
  * portability
 						  
-                                  Enable portability messages
+  Enable portability messages
 								  
  * information
 						  
-                                  Enable information messages
+  Enable information messages
 								  
  * unusedFunction
 						  
-                                  Check for unused functions. It is recommendto only enable this when the whole program is scanned.
+  Check for unused functions. It is recommendto only enable this when the whole program is scanned.
 								  
  * missingInclude
 						  
-                                  Warn if there are missing includes. For detailed information, use '--check-config'.
+  Warn if there are missing includes. For detailed information, use '--check-config'.
 								  
-                         Several ids can be given if you separate them with commas. See also --std
+  Several ids can be given if you separate them with commas. See also --std
 						 
 --error-exitcode=<n> If errors are found, integer [n] is returned instead of the default '0'. '1' is returned if arguments are not valid or if no input files are
                          provided. Note that your operating system can modify this value, e.g. '256' can become '0'.
@@ -67,12 +67,10 @@ Options:
 
 -I <dir>             Give path to search for include files. Give several -I parameters to give several paths. First given path is searched for contained header files first. If paths are relative to source files, this is not needed.
 
---includes-file=<file>
-                         Specify directory paths to search for included header files in a text file. Add one include path per line.
-                         First given path is searched for contained header files first. If paths are relative to source files, this is not needed.
+--includes-file=<file> Specify directory paths to search for included header files in a text file. Add one include path per line. First given path is searched for contained header files first. If paths are relative to source files, this is not needed.
 						 
 --include=<file>
-                         Force inclusion of a file before the checked file. Can be used for example when checking the Linux kernel, where autoconf.h needs to be included for every file compiled. Works the same way as the GCC -include option.
+  Force inclusion of a file before the checked file. Can be used for example when checking the Linux kernel, where autoconf.h needs to be included for every file compiled. Works the same way as the GCC -include option.
 						 
 -i <dir or file>     Give a source file or source file directory to exclude from the check. This applies only to source files so header files included by source files are not matched. Directory name is matched to all parts of the path.
 
@@ -84,31 +82,31 @@ Options:
 
 --language=<language>, -x <language>
 
-                         Forces seccheck to check all files as the given language. Valid values are: c, c++
+  Forces seccheck to check all files as the given language. Valid values are: c, c++
 						 
 --library=<cfg>
 
-                         Use library configuration.
+  Use library configuration.
 						 
 --max-configs=<limit>
                          Maximum number of configurations to check in a file before skipping it. Default is '12'. If used together with '--force', the last option is the one that is effective.
 						 
 --platform=<type>    Specifies platform specific types and sizes. The available platforms are:
 
-                          * unix32
-                                 32 bit unix variant
+ * unix32
+  32 bit unix variant
 								 
-                          * unix64
-                                 64 bit unix variant
+ * unix64
+   64 bit unix variant
 								 
-                          * win32A
-                                 32 bit Windows ASCII character encoding
+ * win32A
+  32 bit Windows ASCII character encoding
 								 
-                          * win32W
-                                 32 bit Windows UNICODE character encoding
+ * win32W
+  32 bit Windows UNICODE character encoding
 								 
-                          * win64
-                                 64 bit Windows
+ * win64
+  64 bit Windows
 								 
 -q, --quiet          Only print error messages.
 
@@ -116,7 +114,7 @@ Options:
 
 -rp=<paths>, --relative-paths=<paths>
 
-                         Use relative paths in output. When given, <paths> are used as base. You can separate multiple paths by ';'.                          Otherwise path where source files are searched is used.  We use string comparison to create relative paths, so using e.g. ~ for home folder does not work. It is currently only possible to apply the base paths to files that are on a lower level in the directory tree.
+  Use relative paths in output. When given, <paths> are used as base. You can separate multiple paths by ';'. Otherwise path where source files are searched is used.  We use string comparison to create relative paths, so using e.g. ~ for home folder does not work. It is currently only possible to apply the base paths to files that are on a lower level in the directory tree.
 						 
 --report-progress    Report progress messages while checking a file.
 
