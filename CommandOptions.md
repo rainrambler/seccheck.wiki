@@ -1,18 +1,26 @@
 Options:
 
 --append=<file>      This allows you to provide information about functions by providing an implementation for them.
-						 
+
+
 --check-config       Check seccheck configuration. The normal code analysis is disabled by this flag.
-						 
+
+
+
 --check-library      Show information messages when library files have incomplete info.
-						 
+
+
+
 -D<ID>               Define preprocessor symbol. Unless --max-configs or --force is used, Cppcheck will only check the given configuration when -D is used.
                      
   Example: '-DDEBUG=1 -D__cplusplus'.
-						 
+
+
+
 -U<ID>               Undefine preprocessor symbol. Use -U to explicitly hide certain #ifdef <ID> code paths from checking.
 
   Example: '-UDEBUG'
+
 
 --enable=<id>        Enable additional checks. The available ids are:
 
@@ -49,36 +57,47 @@ Options:
   Warn if there are missing includes. For detailed information, use '--check-config'.
 								  
   Several ids can be given if you separate them with commas. See also --std
-						 
---error-exitcode=<n> If errors are found, integer [n] is returned instead of the default '0'. '1' is returned if arguments are not valid or if no input files are
-                         provided. Note that your operating system can modify this value, e.g. '256' can become '0'.
-						 
+
+
+--error-exitcode=<n> If errors are found, integer [n] is returned instead of the default '0'. '1' is returned if arguments are not valid or if no input files are provided. Note that your operating system can modify this value, e.g. '256' can become '0'.
+
+
 --errorlist          Print a list of all the error messages in XML format.
 
---exitcode-suppressions=<file>
 
-                         Used when certain messages should be displayed but should not cause a non-zero exitcode.
-						 
+--exitcode-suppressions=<file> Used when certain messages should be displayed but should not cause a non-zero exitcode.
+
+
 --file-list=<file>   Specify the files to check in a text file. Add one filename per line. When file is '-,' the file list will be read from standard input.
+
 
 -f, --force          Force checking of all configurations in files. If used together with '--max-configs=', the last option is the one that is effective.
 
+
 -h, --help           Print this help.
 
--I <dir>             Give path to search for include files. Give several -I parameters to give several paths. First given path is searched for contained header files first. If paths are relative to source files, this is not needed.
 
---includes-file=<file> Specify directory paths to search for included header files in a text file. Add one include path per line. First given path is searched for contained header files first. If paths are relative to source files, this is not needed.
+-I <dir> Give path to search for include files. Give several -I parameters to give several paths. First given path is searched for contained header files first. If paths are relative to source files, this is not needed.
+
+
+ --includes-file=<file> Specify directory paths to search for included header files in a text file. Add one include path per line. First given path is searched for contained header files first. If paths are relative to source files, this is not needed.
+
 						 
---include=<file>
+ --include=<file>
   Force inclusion of a file before the checked file. Can be used for example when checking the Linux kernel, where autoconf.h needs to be included for every file compiled. Works the same way as the GCC -include option.
-						 
--i <dir or file>     Give a source file or source file directory to exclude from the check. This applies only to source files so header files included by source files are not matched. Directory name is matched to all parts of the path.
 
---inconclusive       Allow that Cppcheck reports even though the analysis is inconclusive. There are false positives with this option. Each result must be carefully investigated before you know if it is good or bad.
+			 
+ -i <dir or file>     Give a source file or source file directory to exclude from the check. This applies only to source files so header files included by source files are not matched. Directory name is matched to all parts of the path.
 
---inline-suppr       Enable inline suppressions. Use them by placing one or more comments, like: '// seccheck-suppress warningId' on the lines before the warning to suppress.
-						 
--j <jobs>            Start [jobs] threads to do the checking simultaneously.
+
+ --inconclusive       Allow that Cppcheck reports even though the analysis is inconclusive. There are false positives with this option. Each result must be carefully investigated before you know if it is good or bad.
+
+
+ --inline-suppr       Enable inline suppressions. Use them by placing one or more comments, like: '// seccheck-suppress warningId' on the lines before the warning to suppress.
+
+
+ -j <jobs>            Start [jobs] threads to do the checking simultaneously.
+
 
 --language=<language>, -x <language>
 
