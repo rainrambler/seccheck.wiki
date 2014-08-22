@@ -12,14 +12,6 @@
 
 * Find the Comparation of two '''float variables'''.
 
-== Integers ==
-
-[TODO]
-
-== SizeOfPointer ==
-
-[TODO]
-
 == UnsafeFunctions ==
 
 * Check unsafe functions. 
@@ -30,3 +22,10 @@
 
 * Check suspicious variable names like "password", which may mean hard-coded password.
 
+== Integers ==
+
+[TODO]
+
+== SizeOfPointer ==
+
+[TODO]
