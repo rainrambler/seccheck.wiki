@@ -1,0 +1,18 @@
+== ClassSecurity ==
+
+* Check for private static members of class. See: MSC22-CPP. Do not define static private members
+* Destructor of base class should be virtual.
+* Avoid use delete this statement. use [delete this;] statement may cause error if accessing its members after delete. 
+
+== ComplexCopying ==
+
+* Complex objects copying in parameters or equation may slow down the system performance.
+
+== FloatArithmetic ==
+
+== Integers ==
+
+== SizeOfPointer ==
+
+== UnsafeFunctions ==
+
