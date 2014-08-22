@@ -1,18 +1,32 @@
 == ClassSecurity ==
 
-* Check for private static members of class. See: MSC22-CPP. Do not define static private members
-* Destructor of base class should be virtual.
-* Avoid use delete this statement. use [delete this;] statement may cause error if accessing its members after delete. 
+* Check for '''private static members''' of class. See: MSC22-CPP. Do not define static private members
+* Destructor of base class should be '''virtual'''.
+* Avoid use '''delete this''' statement. use '''delete this;''' statement may cause error if accessing its members after delete. 
 
 == ComplexCopying ==
 
-* Complex objects copying in parameters or equation may slow down the system performance.
+* Complex '''objects copying''' in parameters or equation may slow down the system performance.
 
 == FloatArithmetic ==
 
+* Find the Comparation of two '''float variables'''.
+
 == Integers ==
+
+[TODO]
 
 == SizeOfPointer ==
 
+[TODO]
+
 == UnsafeFunctions ==
+
+* Check unsafe functions. 
+** [CERT INT06-CPP] string token to integer
+** [CERT MEM08-CPP] Raw memory
+** [CERT FIO17-CPP] C-style input and output
+** [CERT FIO12-CPP] Unsafe stream
+
+* Check suspicious variable names like "password", which may mean hard-coded password.
 
